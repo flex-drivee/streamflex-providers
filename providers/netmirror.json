@@ -14,8 +14,10 @@
   "status": "online",
 
   "domains": {
-    "primary": "https://net52.cc",
+    "primary": "https://net89.cc",
     "mirrors": [
+      "https://net11.cc",
+      "https://net52.cc",
       "https://net50.cc",
       "https://net77.cc"
     ],
